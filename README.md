@@ -1,19 +1,21 @@
-<img src="assets/banner.svg" alt="João Victor da Silva — AI-First data and climate intelligence for agriculture" width="100%">
+<img src="assets/banner.svg" alt="João Victor da Silva — Python, data engineering and AI-First development" width="100%">
 
 <br>
 
-I started out tracking farm inputs, fleet and work orders at a sugarcane mill. Today I work in planning and climate intelligence at **Raízen**. In 6 years, I've learned that agriculture rarely lacks data. What's missing is connecting what's scattered across SAP, TOTVS, PIMS and spreadsheets, and delivering it in time to change the decision. That's where I work, with an **AI-First** mindset: AI speeds up the build, while business rules and decisions stay human.
+I'm a developer focused on Python, data engineering and full-stack apps, building with an **AI-First** workflow. Six years working with real operational data taught me that the hard part is rarely the model. It's getting messy, scattered data into a shape that systems and people can trust. That's what I build.
 
 <br>
 
-<img src="assets/cards.svg" alt="01. From ERP to dashboard: I integrate SAP, TOTVS, PIMS and SQL Server into Power BI models used in daily operations. 02. Systems where none exist: when a process is manual, I build the system; E-STOK digitized input withdrawals and became Vorion. 03. Climate into operations: water balance, seasonal forecasts (NMME) and satellite rainfall (CHIRPS) to tell when fieldwork is possible." width="100%">
+<img src="assets/cards.svg" alt="01. Data pipelines: Python, PySpark and SQL pipelines pulling from APIs, ERPs and satellite data (CHIRPS, NASA POWER, Earth Engine). 02. Full-stack apps: from a Tkinter + SQLite desktop tool to a React, Node.js and PostgreSQL web platform. 03. AI-First building: AI speeds up the code and design work; I own the business rules, testing and decisions." width="100%">
 
 ### 🚀 Projects
 
 | Project | What it is |
 |---|---|
-| **[PARSEC](https://github.com/joaovictorss04/PARSEC)** | Free water intelligence platform: sequential water balance, rainfall and forecasts to estimate each farm's operational availability. *In development.* |
+| **AI Agents Office** | Multi-agent system where AI agents handle data quality, development, weather monitoring and reporting, working in a 3D pixel-art office. Python. *Private, in progress.* |
+| **[PARSEC](https://github.com/joaovictorss04/PARSEC)** | Free water intelligence platform: sequential water balance, rainfall and forecasts to estimate each farm's operational availability. Python. *In development.* |
 | **Vorion** | Modular management platform for farm operations: input inventory, work orders and supplies. React, Node.js and PostgreSQL. *Inventory module in production.* |
+| **[Controle-Materiais](https://github.com/joaovictorss04/Controle-Materiais)** | Desktop materials control system: inbound, reservations and PDF receipts. Python, Tkinter and SQLite. |
 
 ### 🧠 AI & Engineering
 
