@@ -28,13 +28,13 @@ whoami:
 
 Sequential daily water balance (**Thornthwaite–Mather, 1955**), computed strictly in `(unit, day)` order — state never leaks between farms:
 
-$$
+```math
 NEG\_AC_t = NEG\_AC_{t-1} + (P_t - ETP_t) \quad\text{when } P_t < ETP_t
-$$
+```
 
-$$
+```math
 ARM_t = CAD \cdot e^{\,NEG\_AC_t / CAD} \qquad ETR_t = P_t + |ALT_t| \qquad DEF_t = ETP_t - ETR_t
-$$
+```
 
 ```mermaid
 flowchart LR
