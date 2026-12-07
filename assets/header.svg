@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="João Victor da Silva — data and AI engineer for agtech: water-balance engines, climate data pipelines and multi-agent systems">
+  <title>João Victor da Silva — data &amp; AI engineer · agtech</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0E1A14"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34D399" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1F2A3A" stroke-width="1"/>
+    </pattern>
+    <clipPath id="c1"><rect x="40" y="70" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="0.3s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="40" y="100" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="1.3s" dur="0.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="40" y="150" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="1.8s" dur="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="40" y="180" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="2.8s" dur="0.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="40" y="230" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="3.3s" dur="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c6"><rect x="40" y="260" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="4.7s" dur="0.2s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .p{fill:#34D399}.c{fill:#E5E7EB}.o{fill:#94A3B8}.k{fill:#60A5FA}.y{fill:#FBBF24}
+    .lbl{font-size:11px;fill:#64748B;letter-spacing:.08em}
+    .blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+    .line{stroke-dasharray:900;stroke-dashoffset:900;animation:d 2.4s 1s ease-out forwards}
+    @keyframes d{to{stroke-dashoffset:0}}
+    .bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:g .6s ease-out forwards}
+    @keyframes g{to{transform:scaleY(1)}}
+    .fade{opacity:0;animation:f .8s 3.2s forwards}@keyframes f{to{opacity:1}}
+  </style>
+
+  <rect width="1200" height="360" rx="14" fill="url(#bg)"/>
+  <rect x="720" y="50" width="450" height="280" fill="url(#grid)" opacity=".55"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="14" fill="none" stroke="#1F2A3A"/>
+
+  <!-- window chrome -->
+  <circle cx="28" cy="26" r="6" fill="#F87171"/><circle cx="48" cy="26" r="6" fill="#FBBF24"/><circle cx="68" cy="26" r="6" fill="#34D399"/>
+  <text x="96" y="30" class="mono lbl">joaovictorss04@agtech: ~/parsec</text>
+  <line x1="0" y1="50" x2="1200" y2="50" stroke="#1F2A3A"/>
+
+  <!-- terminal -->
+  <g class="mono" font-size="18">
+    <g clip-path="url(#c1)"><text x="40" y="91"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="40" y="121" class="o">João Victor da Silva · data &amp; AI engineer · agtech</text></g>
+    <g clip-path="url(#c3)"><text x="40" y="171"><tspan class="p">$ </tspan><tspan class="c">cat focus.txt</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="40" y="201" class="o">water balance · climate pipelines · AI agents</text></g>
+    <g clip-path="url(#c5)"><text x="40" y="251"><tspan class="p">$ </tspan><tspan class="c">parsec simulate </tspan><tspan class="k">--unit</tspan><tspan class="c"> farm_01 </tspan><tspan class="k">--cad</tspan><tspan class="c"> 100</tspan></text></g>
+    <g clip-path="url(#c6)"><text x="40" y="281"><tspan class="p">▸ </tspan><tspan class="c">ARM </tspan><tspan class="y">74.2</tspan><tspan class="c"> mm · DEF </tspan><tspan class="y">3.1</tspan><tspan class="c"> mm · workable </tspan><tspan class="p">4/5 ✓</tspan></text></g>
+    <rect x="40" y="298" width="11" height="20" class="blink" fill="#34D399"/>
+  </g>
+
+  <!-- chart: rain bars + soil water storage -->
+  <text x="740" y="76" class="mono lbl">RAIN (mm/day)  ·  ARM — SOIL WATER STORAGE (mm)</text>
+  <g fill="#60A5FA" opacity=".85">
+    <rect class="bar" style="animation-delay:.2s" x="752" y="270" width="14" height="40"/>
+    <rect class="bar" style="animation-delay:.3s" x="792" y="290" width="14" height="20"/>
+    <rect class="bar" style="animation-delay:.4s" x="832" y="200" width="14" height="110"/>
+    <rect class="bar" style="animation-delay:.5s" x="872" y="250" width="14" height="60"/>
+    <rect class="bar" style="animation-delay:.6s" x="952" y="296" width="14" height="14"/>
+    <rect class="bar" style="animation-delay:.7s" x="1032" y="230" width="14" height="80"/>
+    <rect class="bar" style="animation-delay:.8s" x="1072" y="282" width="14" height="28"/>
+    <rect class="bar" style="animation-delay:.9s" x="1132" y="300" width="14" height="10"/>
+  </g>
+  <path d="M740 170 L780 160 L820 168 L860 110 L900 100 L940 128 L980 150 L1020 172 L1060 132 L1100 140 L1140 158 L1160 166 L1160 310 L740 310Z" fill="url(#water)" class="fade"/>
+  <path class="line" d="M740 170 L780 160 L820 168 L860 110 L900 100 L940 128 L980 150 L1020 172 L1060 132 L1100 140 L1140 158 L1160 166" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="740" y1="120" x2="1160" y2="120" stroke="#FBBF24" stroke-dasharray="4 6" opacity=".7"/>
+  <text x="1160" y="114" text-anchor="end" class="mono lbl" style="fill:#FBBF24">TRAFFICABILITY THRESHOLD</text>
+  <line x1="740" y1="310" x2="1160" y2="310" stroke="#334155"/>
+</svg>
