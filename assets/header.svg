@@ -1,71 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="João Victor da Silva — data and AI engineer for agtech: water-balance engines, climate data pipelines and multi-agent systems">
-  <title>João Victor da Silva — data &amp; AI engineer · agtech</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#0E1A14"/>
-    </linearGradient>
-    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#34D399" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#1F2A3A" stroke-width="1"/>
-    </pattern>
-    <clipPath id="c1"><rect x="40" y="70" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="0.3s" dur="0.9s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c2"><rect x="40" y="100" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="1.3s" dur="0.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c3"><rect x="40" y="150" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="1.8s" dur="0.9s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c4"><rect x="40" y="180" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="2.8s" dur="0.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c5"><rect x="40" y="230" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="3.3s" dur="1.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="c6"><rect x="40" y="260" height="30" width="0"><animate attributeName="width" from="0" to="640" begin="4.7s" dur="0.2s" fill="freeze"/></rect></clipPath>
-  </defs>
-  <style>
-    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
-    .p{fill:#34D399}.c{fill:#E5E7EB}.o{fill:#94A3B8}.k{fill:#60A5FA}.y{fill:#FBBF24}
-    .lbl{font-size:11px;fill:#64748B;letter-spacing:.08em}
-    .blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
-    .line{stroke-dasharray:900;stroke-dashoffset:900;animation:d 2.4s 1s ease-out forwards}
-    @keyframes d{to{stroke-dashoffset:0}}
-    .bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:g .6s ease-out forwards}
-    @keyframes g{to{transform:scaleY(1)}}
-    .fade{opacity:0;animation:f .8s 3.2s forwards}@keyframes f{to{opacity:1}}
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Codex Hydrologicus — João Victor da Silva, data and AI engineering for agtech">
+<style>
+  .t { font-family: 'Palatino Linotype','Book Antiqua',Palatino,'EB Garamond',Garamond,Georgia,serif; fill: #3B2A1A; }
+  .rain { stroke: #5A3E22; stroke-width: 1.1; stroke-dasharray: 7 9; animation: fall 1.8s linear infinite; }
+  @keyframes fall { to { stroke-dashoffset: -32; } }
+  .spin { transform-origin: 190px 178px; animation: spin 140s linear infinite; }
+  .spin2 { transform-origin: 1010px 190px; animation: spin 200s linear infinite reverse; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .rain, .spin, .spin2 { animation: none; } }
+</style>
+<defs>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+    <stop offset="55%" stop-color="#F1E3C2"/>
+    <stop offset="85%" stop-color="#E2C996"/>
+    <stop offset="100%" stop-color="#C9A46A"/>
+  </radialGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4"/>
+    <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.24  0 0 0 0 0.12  0 0 0 0.09 0"/>
+  </filter>
+  <filter id="stain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="3" seed="11"/>
+    <feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.38  0 0 0 0 0.16  0 0 0 0.55 -0.18"/>
+  </filter>
+  <clipPath id="dropclip"><path d="M190,98 C206,142 252,178 252,228 A62,62 0 1 1 128,228 C128,178 174,142 190,98 Z"/></clipPath>
+  <clipPath id="soilclip"><circle cx="1010" cy="190" r="112"/></clipPath>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#5A3E22" stroke-width="0.8"/>
+  </pattern>
+  <path id="ringR" d="M1010,190 m-136,0 a136,136 0 1,1 272,0 a136,136 0 1,1 -272,0"/>
+</defs>
 
-  <rect width="1200" height="360" rx="14" fill="url(#bg)"/>
-  <rect x="720" y="50" width="450" height="280" fill="url(#grid)" opacity=".55"/>
-  <rect x=".5" y=".5" width="1199" height="359" rx="14" fill="none" stroke="#1F2A3A"/>
+<!-- pergaminho -->
+<rect width="1200" height="380" fill="url(#vig)"/>
+<rect width="1200" height="380" filter="url(#stain)"/>
+<rect width="1200" height="380" filter="url(#grain)"/>
 
-  <!-- window chrome -->
-  <circle cx="28" cy="26" r="6" fill="#F87171"/><circle cx="48" cy="26" r="6" fill="#FBBF24"/><circle cx="68" cy="26" r="6" fill="#34D399"/>
-  <text x="96" y="30" class="mono lbl">joaovictorss04@agtech: ~/parsec</text>
-  <line x1="0" y1="50" x2="1200" y2="50" stroke="#1F2A3A"/>
+<!-- moldura -->
+<rect x="14" y="14" width="1172" height="352" fill="none" stroke="#5A3E22" stroke-width="2.4"/>
+<rect x="22" y="22" width="1156" height="336" fill="none" stroke="#5A3E22" stroke-width="0.7"/>
+<g transform="translate(28,28) scale(1,1)" stroke="#5A3E22" fill="none" stroke-width="1"><path d="M0,28 Q0,0 28,0"/><path d="M6,28 Q6,6 28,6"/><circle cx="14" cy="14" r="3" fill="#8B2A1E" stroke="none"/></g><g transform="translate(1172,28) scale(-1,1)" stroke="#5A3E22" fill="none" stroke-width="1"><path d="M0,28 Q0,0 28,0"/><path d="M6,28 Q6,6 28,6"/><circle cx="14" cy="14" r="3" fill="#8B2A1E" stroke="none"/></g><g transform="translate(28,352) scale(1,-1)" stroke="#5A3E22" fill="none" stroke-width="1"><path d="M0,28 Q0,0 28,0"/><path d="M6,28 Q6,6 28,6"/><circle cx="14" cy="14" r="3" fill="#8B2A1E" stroke="none"/></g><g transform="translate(1172,352) scale(-1,-1)" stroke="#5A3E22" fill="none" stroke-width="1"><path d="M0,28 Q0,0 28,0"/><path d="M6,28 Q6,6 28,6"/><circle cx="14" cy="14" r="3" fill="#8B2A1E" stroke="none"/></g>
 
-  <!-- terminal -->
-  <g class="mono" font-size="18">
-    <g clip-path="url(#c1)"><text x="40" y="91"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text></g>
-    <g clip-path="url(#c2)"><text x="40" y="121" class="o">João Victor da Silva · data &amp; AI engineer · agtech</text></g>
-    <g clip-path="url(#c3)"><text x="40" y="171"><tspan class="p">$ </tspan><tspan class="c">cat focus.txt</tspan></text></g>
-    <g clip-path="url(#c4)"><text x="40" y="201" class="o">water balance · climate pipelines · AI agents</text></g>
-    <g clip-path="url(#c5)"><text x="40" y="251"><tspan class="p">$ </tspan><tspan class="c">parsec simulate </tspan><tspan class="k">--unit</tspan><tspan class="c"> farm_01 </tspan><tspan class="k">--cad</tspan><tspan class="c"> 100</tspan></text></g>
-    <g clip-path="url(#c6)"><text x="40" y="281"><tspan class="p">▸ </tspan><tspan class="c">ARM </tspan><tspan class="y">74.2</tspan><tspan class="c"> mm · DEF </tspan><tspan class="y">3.1</tspan><tspan class="c"> mm · workable </tspan><tspan class="p">4/5 ✓</tspan></text></g>
-    <rect x="40" y="298" width="11" height="20" class="blink" fill="#34D399"/>
+<!-- fig. 1 : estudo vitruviano da gota (balanço hídrico) -->
+<g transform="translate(190,178) scale(0.84) translate(-190,-178)">
+<g fill="none" stroke="#5A3E22">
+  <circle cx="190" cy="178" r="132" stroke-width="1.3"/>
+  <rect x="75" y="80" width="230" height="230" stroke-width="1" opacity="0.8"/>
+  <g stroke-width="0.5" stroke-dasharray="3 4" opacity="0.7">
+    <line x1="75" y1="80" x2="305" y2="310"/><line x1="305" y1="80" x2="75" y2="310"/>
+    <line x1="190" y1="40" x2="190" y2="318"/><line x1="52" y1="228" x2="328" y2="228"/>
+    <circle cx="190" cy="228" r="96"/>
   </g>
-
-  <!-- chart: rain bars + soil water storage -->
-  <text x="740" y="76" class="mono lbl">RAIN (mm/day)  ·  ARM — SOIL WATER STORAGE (mm)</text>
-  <g fill="#60A5FA" opacity=".85">
-    <rect class="bar" style="animation-delay:.2s" x="752" y="270" width="14" height="40"/>
-    <rect class="bar" style="animation-delay:.3s" x="792" y="290" width="14" height="20"/>
-    <rect class="bar" style="animation-delay:.4s" x="832" y="200" width="14" height="110"/>
-    <rect class="bar" style="animation-delay:.5s" x="872" y="250" width="14" height="60"/>
-    <rect class="bar" style="animation-delay:.6s" x="952" y="296" width="14" height="14"/>
-    <rect class="bar" style="animation-delay:.7s" x="1032" y="230" width="14" height="80"/>
-    <rect class="bar" style="animation-delay:.8s" x="1072" y="282" width="14" height="28"/>
-    <rect class="bar" style="animation-delay:.9s" x="1132" y="300" width="14" height="10"/>
+</g>
+<g class="spin"><g><circle cx="190" cy="178" r="144.00" fill="none" stroke="#5A3E22" stroke-width="4" stroke-dasharray="0.8 6.740"/><circle cx="190" cy="178" r="141.00" fill="none" stroke="#5A3E22" stroke-width="10" stroke-dasharray="0.8 73.027"/></g>
+  <circle cx="190" cy="178" r="146" fill="none" stroke="#5A3E22" stroke-width="0.6"/></g>
+<rect x="100" y="246" width="180" height="60" fill="url(#hatch)" clip-path="url(#dropclip)" opacity="0.9"/>
+<path d="M190,98 C206,142 252,178 252,228 A62,62 0 1 1 128,228 C128,178 174,142 190,98 Z" fill="none" stroke="#3B2A1A" stroke-width="2"/>
+<line x1="126" y1="246" x2="254" y2="246" stroke="#8B2A1E" stroke-width="1.2"/>
+<g stroke="#5A3E22" stroke-width="0.8" fill="none">
+  <line x1="270" y1="166" x2="270" y2="290"/><path d="M266,170 l4,-4 l4,4 M266,286 l4,4 l4,-4"/>
+</g>
+<g class="t" font-style="italic" font-size="13" fill="#5A3E22">
+  <text x="276" y="232">CAD</text>
+  <text x="138" y="241" fill="#8B2A1E">ARM</text>
+  <text x="195" y="94">a</text><text x="120" y="232">b</text><text x="256" y="232">c</text>
   </g>
-  <path d="M740 170 L780 160 L820 168 L860 110 L900 100 L940 128 L980 150 L1020 172 L1060 132 L1100 140 L1140 158 L1160 166 L1160 310 L740 310Z" fill="url(#water)" class="fade"/>
-  <path class="line" d="M740 170 L780 160 L820 168 L860 110 L900 100 L940 128 L980 150 L1020 172 L1060 132 L1100 140 L1140 158 L1160 166" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linejoin="round"/>
-  <line x1="740" y1="120" x2="1160" y2="120" stroke="#FBBF24" stroke-dasharray="4 6" opacity=".7"/>
-  <text x="1160" y="114" text-anchor="end" class="mono lbl" style="fill:#FBBF24">TRAFFICABILITY THRESHOLD</text>
-  <line x1="740" y1="310" x2="1160" y2="310" stroke="#334155"/>
+</g>
+<text class="t" x="66" y="346" font-size="12" font-style="italic" fill="#5A3E22">fig. I — de aqua in terra servata</text>
+<text class="t" transform="translate(214,322) rotate(-3)" font-style="italic" font-size="12" fill="#5A3E22" opacity="0.8">ARM = CAD · e^(NEG/CAD)</text>
+
+<!-- texto central -->
+<g class="t" text-anchor="middle">
+  <text x="600" y="92" font-size="17" letter-spacing="9" fill="#7A4E24">CODEX · HYDROLOGICVS</text>
+  <g stroke="#5A3E22" stroke-width="0.8"><line x1="470" y1="110" x2="580" y2="110"/><line x1="620" y1="110" x2="730" y2="110"/></g>
+  <path d="M600,104 l6,6 l-6,6 l-6,-6 z" fill="#8B2A1E"/>
+  <text x="600" y="178" font-size="56" letter-spacing="1"><tspan fill="#8B2A1E" font-size="70">J</tspan>oão Victor da Silva</text>
+  <text x="600" y="220" font-size="23" font-style="italic" fill="#5A3E22">de aqua, terra et numeris</text>
+  <text x="600" y="262" font-size="15" letter-spacing="3">DATA &amp; AI ENGINEERING FOR AGTECH</text>
+  <text x="600" y="284" font-size="14" font-style="italic" fill="#5A3E22">climate · water balance · field operations · ERP</text>
+  <text x="600" y="322" font-size="12" letter-spacing="5" fill="#7A4E24">SANCTVS PAVLVS · BRASILIA · MMXXVI</text>
+</g>
+<!-- nota em escrita espelhada, à maneira de Leonardo -->
+<text class="t" transform="translate(600,350) scale(-1,1)" text-anchor="middle" font-size="12" font-style="italic" fill="#5A3E22" opacity="0.6">l'acqua è il vetturale della natura</text>
+
+<!-- fig. 2 : astrolábio do ciclo da água -->
+<g transform="translate(1010,190) scale(0.84) translate(-1010,-190)">
+<g clip-path="url(#soilclip)">
+  <rect x="890" y="228" width="240" height="90" fill="url(#hatch)" opacity="0.75"/>
+  <g fill="#5A3E22" opacity="0.7"><circle cx="945" cy="248" r="2.2"/><circle cx="1075" cy="250" r="2.2"/><circle cx="960" cy="290" r="2.2"/><circle cx="1050" cy="292" r="2.2"/><circle cx="1010" cy="296" r="2.2"/></g>
+</g>
+<g fill="none" stroke="#5A3E22">
+  <circle cx="1010" cy="190" r="112" stroke-width="1.4"/>
+  <circle cx="1010" cy="190" r="122" stroke-width="0.6"/>
+  <circle cx="1010" cy="190" r="150" stroke-width="0.6"/>
+  <line x1="898" y1="228" x2="1122" y2="228" stroke="#3B2A1A" stroke-width="1.6" clip-path="url(#soilclip)"/>
+  <path d="M928,148 a14,14 0 0 1 24,-10 a18,18 0 0 1 34,2 a13,13 0 0 1 12,22 h-66 a10,10 0 0 1 -4,-14 z" stroke-width="1.3" fill="#F1E3C2"/>
+  <circle cx="1062" cy="118" r="15" stroke-width="1.3"/>
+  <g stroke-width="1"><line x1="1083.0" y1="118.0" x2="1091.0" y2="118.0"/><line x1="1080.2" y1="128.5" x2="1087.1" y2="132.5"/><line x1="1072.5" y1="136.2" x2="1076.5" y2="143.1"/><line x1="1062.0" y1="139.0" x2="1062.0" y2="147.0"/><line x1="1051.5" y1="136.2" x2="1047.5" y2="143.1"/><line x1="1043.8" y1="128.5" x2="1036.9" y2="132.5"/><line x1="1041.0" y1="118.0" x2="1033.0" y2="118.0"/><line x1="1043.8" y1="107.5" x2="1036.9" y2="103.5"/><line x1="1051.5" y1="99.8" x2="1047.5" y2="92.9"/><line x1="1062.0" y1="97.0" x2="1062.0" y2="89.0"/><line x1="1072.5" y1="99.8" x2="1076.5" y2="92.9"/><line x1="1080.2" y1="107.5" x2="1087.1" y2="103.5"/></g>
+  <g stroke-width="1"><path d="M1050,228 q-7,-12 0,-24 q7,-12 0,-24 q-7,-12 0,-24" /><path d="M1046,160 l4,-8 l4,8" /><path d="M1068,228 q-7,-12 0,-24 q7,-12 0,-24 q-7,-12 0,-24" /><path d="M1064,160 l4,-8 l4,8" /><path d="M1086,228 q-7,-12 0,-24 q7,-12 0,-24 q-7,-12 0,-24" /><path d="M1082,160 l4,-8 l4,8" /></g>
+</g>
+<line x1="945" y1="150" x2="935" y2="228" class="rain" style="animation-delay:-0s"/><line x1="962" y1="150" x2="952" y2="228" class="rain" style="animation-delay:-0.7s"/><line x1="979" y1="150" x2="969" y2="228" class="rain" style="animation-delay:-1.4s"/><line x1="996" y1="150" x2="986" y2="228" class="rain" style="animation-delay:-0.35s"/><line x1="1013" y1="150" x2="1003" y2="228" class="rain" style="animation-delay:-1.05s"/>
+<g class="spin2"><g><circle cx="1010" cy="190" r="120.50" fill="none" stroke="#5A3E22" stroke-width="3" stroke-dasharray="0.7 9.816"/><circle cx="1010" cy="190" r="118.00" fill="none" stroke="#5A3E22" stroke-width="8" stroke-dasharray="0.7 61.085"/></g></g>
+<text class="t" font-size="11.5" fill="#5A3E22"><textPath href="#ringR" xlink:href="#ringR" textLength="842" lengthAdjust="spacing">PLVVIA · EVAPOTRANSPIRATIO · RESERVA TERRAE · DEFECTVS · EXCESSVS ·</textPath></text>
+<g class="t" font-style="italic" fill="#3B2A1A" text-anchor="middle">
+  <rect x="952" y="250" width="116" height="24" fill="#EEDDB8" stroke="#5A3E22" stroke-width="0.6"/>
+  <text x="1010" y="267" font-size="15">P − ETP = ΔARM</text>
+</g>
+</g>
+<text class="t" x="1010" y="346" text-anchor="middle" font-size="12" font-style="italic" fill="#5A3E22">fig. II — circulus aquae</text>
 </svg>
