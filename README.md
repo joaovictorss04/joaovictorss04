@@ -6,17 +6,17 @@ AI writes fast. I own the business rules, the tests and the decisions.
 
 [LinkedIn](https://www.linkedin.com/in/joaovictorslv) &nbsp;|&nbsp; [Hugging Face](https://huggingface.co/joaovictorss04) &nbsp;|&nbsp; São Paulo, Brazil (UTC-3)
 
-## [Wingover](https://github.com/joaovictorss04/wingover): an AI assistant that sees and operates Windows
+## Iris: a voice assistant that sees and operates Windows
 
-<a href="https://github.com/joaovictorss04/wingover"><img src="assets/wingover-loop.svg" width="100%" alt="Wingover agent loop: listen, look, plan, ask for approval when the action is risky, act, verify, and look again if needed."></a>
+<img src="assets/iris.svg" width="100%" alt="Iris, a black bar with two eyes, hears a request in Portuguese. She listens, looks at the window, plans, asks for approval when the action is delicate, acts and verifies.">
 
-Talk to your computer in Portuguese or English. Wingover looks at the window you're working in, answers out loud and, with your permission, clicks, types and organises things for you.
+Iris lives at the top edge of my screen: a small black bar with two eyes. I call her by name or with a shortcut, ask in Portuguese, and she does it on the computer.
 
-- **Runs where you want.** Fully local with a vision model such as Qwen3-VL-8B, or with OpenAI, Anthropic, Gemini and OpenRouter.
-- **Reads before it looks.** It uses the Windows UI Automation tree first and adds a screenshot or OCR only when the screen needs it.
-- **Treats the screen as data, never as instructions.** Risky actions need approval, passwords and payments are blocked, and there is a global emergency stop.
+- **Runs on my PC.** Speech recognition, vision and the language model are local: Whisper through faster-whisper, and Qwen through llama.cpp.
+- **Learns by conversation.** I can teach her a shortcut or a whole routine by voice, and she knows more than 400 commands out of the box.
+- **Safety is in the code, not in the prompt.** Sending, deleting, buying and account changes need my approval. She never types into a password field, and she pauses the moment I touch the mouse.
 
-Open source, Apache 2.0. Status: v0.1 preview (pre-alpha).
+Written in C# and Python. Private repository, in progress.
 
 ## Driven: an office run by AI agents
 
