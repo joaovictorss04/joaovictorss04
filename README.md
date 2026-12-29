@@ -18,6 +18,19 @@ Iris lives at the top edge of my screen: a small black bar with two eyes. I call
 
 Written in C# and Python. Private repository, in progress.
 
+## [PARSEC](https://github.com/joaovictorss04/PARSEC): can I work in this field today?
+
+<img src="assets/parsec-pastel.svg" width="100%" alt="PARSEC: rain, forecast, soil and crop data feed a daily water balance and rules per operation, which answer yes, with care or not now.">
+
+Driving onto wet soil compacts it, and waiting too long wastes the day. PARSEC is a climate intelligence platform that turns rain, forecast and soil data into one clear answer for each field and each operation.
+
+- **An answer, not a chart.** The simple version is made for a phone in the field. The PRO version adds maps, history and field management.
+- **A water balance for every field.** It runs the Thornthwaite–Mather (1955) sequential method day by day.
+- **No technical input required.** Soil water capacity and crop parameters are estimated, and marked as estimates.
+- **Alerts by email.** Frost, heavy rain and dry soil, only when there is something to report.
+
+The platform is a v0.1 prototype in a private repository. The [water-balance engine](https://github.com/joaovictorss04/PARSEC) is public, with tests.
+
 ## Driven: an office run by AI agents
 
 <img src="assets/driven-office-pastel.svg" width="100%" alt="Driven office: Data Driven, Code Driven, Weather Driven and Insight Driven feed Decision Driven, which sends work back for rework or on to João for approval.">
@@ -25,12 +38,6 @@ Written in C# and Python. Private repository, in progress.
 A 3D voxel office on the desktop where five specialised agents run a weather-intelligence workflow. There is no fixed script: they act on real needs, test before proposing, and ask me before anything goes live.
 
 Private repository, in progress.
-
-## [PARSEC](https://github.com/joaovictorss04/PARSEC): can machines enter this field tomorrow?
-
-Driving onto wet soil compacts it. PARSEC tracks how much water is in the soil of each farm, day by day, using the Thornthwaite–Mather (1955) sequential water balance.
-
-The engine, a CSV command line and tests are in the repository. Rainfall ingestion, forecasts and the workable-day rules come next, built on public climate data.
 
 ## Also built
 
