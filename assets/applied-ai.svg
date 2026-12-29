@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">João Victor da Silva | Applied AI</title>
+<desc id="desc">Voice, vision and AI agents. A set of blue contour lines rises into a signal wave.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2=".18"><stop stop-color="#061125"/><stop offset=".55" stop-color="#081c3c"/><stop offset="1" stop-color="#092860"/></linearGradient>
+  <linearGradient id="blue"><stop offset=".15" stop-color="#1450FF" stop-opacity="0"/><stop offset=".5" stop-color="#1e62ff"/><stop offset="1" stop-color="#448dff"/></linearGradient>
+  <linearGradient id="sky"><stop offset=".26" stop-color="#1478ff" stop-opacity="0"/><stop offset=".55" stop-color="#368eff"/><stop offset="1" stop-color="#45dfff"/></linearGradient>
+  <linearGradient id="ice"><stop offset=".32" stop-color="#0dcaff" stop-opacity="0"/><stop offset=".6" stop-color="#74f5ff"/><stop offset="1" stop-color="#a0f8ff"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#065bff" stop-opacity=".68"/><stop offset="1" stop-color="#0050fe" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#70beff" opacity=".32"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="300" rx="20"/></clipPath>
+</defs>
+<style>
+.pulse{animation:signal 5s ease-in-out infinite;stroke-dasharray:105 1200}
+@keyframes signal{0%{stroke-dashoffset:-290;opacity:0}24%{opacity:1}80%,100%{stroke-dashoffset:-990;opacity:0}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="300" fill="url(#night)"/>
+<ellipse cx="967" cy="173" rx="343" ry="192" fill="url(#aura)"/>
+<rect x="704" width="496" height="300" fill="url(#dots)"/>
+<g fill="none">
+<path d="M360 291 C640 282 670 229 811 195 S1110 325 1230 145" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 294 C640 287 666.875 220.625 814.75 190.66666666666666 S1110 310.7916666666667 1230 135.41666666666666" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 297 C640 292 663.75 212.25 818.5 186.33333333333334 S1110 296.5833333333333 1230 125.83333333333334" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 300 C640 297 660.625 203.875 822.25 182 S1110 282.375 1230 116.25" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 303 C640 302 657.5 195.5 826 177.66666666666666 S1110 268.1666666666667 1230 106.66666666666667" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 306 C640 307 654.375 187.125 829.75 173.33333333333334 S1110 253.95833333333331 1230 97.08333333333333" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 309 C640 312 651.25 178.75 833.5 169 S1110 239.75 1230 87.5" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 312 C640 317 648.125 170.375 837.25 164.66666666666666 S1110 225.54166666666666 1230 77.91666666666666" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 315 C640 322 645 162 841 160.33333333333334 S1110 211.33333333333334 1230 68.33333333333334" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 318 C640 327 641.875 153.625 844.75 156 S1110 197.125 1230 58.75" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 321 C640 332 638.75 145.25 848.5 151.66666666666666 S1110 182.91666666666666 1230 49.16666666666666" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 324 C640 337 635.625 136.875 852.25 147.33333333333334 S1110 168.70833333333334 1230 39.58333333333334" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 327 C640 342 632.5 128.5 856 143 S1110 154.5 1230 30" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 330 C640 347 629.375 120.12500000000001 859.75 138.66666666666669 S1110 140.29166666666669 1230 20.41666666666667" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 333 C640 352 626.25 111.74999999999999 863.5 134.33333333333331 S1110 126.08333333333331 1230 10.833333333333314" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 336 C640 357 623.125 103.375 867.25 130 S1110 111.875 1230 1.25" stroke="url(#blue)" stroke-width="1.65"/>
+<path d="M360 339 C640 362 620 95 871 125.66666666666667 S1110 97.66666666666669 1230 -8.333333333333314" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 342 C640 367 616.875 86.625 874.75 121.33333333333333 S1110 83.45833333333331 1230 -17.916666666666686" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 345 C640 372 613.75 78.25 878.5 117 S1110 69.25 1230 -27.5" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 348 C640 377 610.625 69.875 882.25 112.66666666666667 S1110 55.041666666666686 1230 -37.083333333333314" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 351 C640 382 607.5 61.5 886 108.33333333333333 S1110 40.833333333333314 1230 -46.666666666666686" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 354 C640 387 604.375 53.125 889.75 104 S1110 26.625 1230 -56.25" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 357 C640 392 601.25 44.75 893.5 99.66666666666667 S1110 12.416666666666686 1230 -65.83333333333331" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 360 C640 397 598.125 36.375 897.25 95.33333333333333 S1110 -1.7916666666666856 1230 -75.41666666666669" stroke="url(#sky)" stroke-width="1.65"/>
+<path d="M360 363 C640 402 595 28 901 91 S1110 -16 1230 -85" stroke="url(#ice)" stroke-width="2.8"/>
+<path class="pulse" d="M360 363 C640 402 595 28 901 91 S1110 -16 1230 -85" stroke="#fff" stroke-width="3"/>
+<path class="pulse" style="animation-delay:-2.5s" d="M360 312 C640 317 648.125 170.375 837.25 164.66666666666666 S1110 225.54166666666666 1230 77.91666666666666" stroke="#8beeff" stroke-width="2.3"/>
+</g>
+<circle cx="901" cy="91" r="21" stroke="#79faff" stroke-width="1.4" fill="#0f8dff" fill-opacity=".22"/>
+<circle cx="901" cy="91" r="7" fill="#c9ffff"/>
+<g fill="#54eaff"><path d="M61 70h10l-10 20H51zM77 70h10L77 90H67z"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="104" y="89" font-size="23" fill="#63eaff" font-weight="700" letter-spacing="4">APPLIED AI</text>
+<text x="49" y="173" font-size="64" font-weight="700" letter-spacing="-2.4" fill="#f6faff">João Victor da Silva</text>
+<text x="54" y="231" font-size="31" fill="#c4ddff">AI agents<tspan fill="#42dfff">&#160;&#160;/&#160;&#160;</tspan>Voice<tspan fill="#42dfff">&#160;&#160;/&#160;&#160;</tspan>Computer vision</text>
+</g>
+</g>
+</svg>
