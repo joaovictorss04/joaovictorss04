@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="João Victor da Silva. AI agents and data systems.">
+<img src="assets/hero-green.svg" width="100%" alt="João Victor da Silva. AI agents and data systems.">
 
 I build AI agents and the data systems they depend on. After 6 years in Brazil's sugar-energy sector, I've learned that the hard part is rarely the model. It's getting scattered operational data into a shape that people and systems can trust.
 
@@ -8,7 +8,7 @@ AI writes fast. I own the business rules, the tests and the decisions.
 
 ## Iris: a voice assistant that sees and operates Windows
 
-<img src="assets/iris.svg" width="100%" alt="Iris, a black bar with two eyes, hears a request in Portuguese. She listens, looks at the window, plans, asks for approval when the action is delicate, acts and verifies.">
+<img src="assets/iris-green.svg" width="100%" alt="Iris, a black bar with two eyes, hears a request in Portuguese. She listens, looks at the window, plans, asks for approval when the action is delicate, acts and verifies.">
 
 Iris lives at the top edge of my screen: a small black bar with two eyes. I call her by name or with a shortcut, ask in Portuguese, and she does it on the computer.
 
@@ -20,7 +20,7 @@ Written in C# and Python. Private repository, in progress.
 
 ## Driven: an office run by AI agents
 
-<img src="assets/driven-office.svg" width="100%" alt="Driven office: Data Driven, Code Driven, Weather Driven and Insight Driven feed Decision Driven, which sends work back for rework or on to João for approval.">
+<img src="assets/driven-office-green.svg" width="100%" alt="Driven office: Data Driven, Code Driven, Weather Driven and Insight Driven feed Decision Driven, which sends work back for rework or on to João for approval.">
 
 A 3D voxel office on the desktop where five specialised agents run a weather-intelligence workflow. There is no fixed script: they act on real needs, test before proposing, and ask me before anything goes live.
 
