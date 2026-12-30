@@ -1,33 +1,56 @@
-<img src="assets/applied-ai.svg" width="100%" alt="João Victor da Silva — IA aplicada, voz e visão computacional">
+# IA aplicada e dados
 
-[English](README.md) · **Português** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/joaovictorslv) · [Hugging Face](https://huggingface.co/joaovictorss04) &nbsp; · &nbsp; São Paulo, Brasil
+Desenvolvo assistentes de voz e agentes que rodam no próprio computador e operam o Windows. Minha base é em dados (SQL, pipelines, Power BI), por isso meço o que construo e publico os resultados, inclusive as metas que não bati.
 
-Desenvolvo **agentes de IA que operam programas no computador**. Meu trabalho envolve interpretar pedidos por voz, definir quando o agente precisa de autorização e verificar se cada ação deu certo.
+[English](README.md) | [LinkedIn](https://www.linkedin.com/in/joaovictorslv) | [Hugging Face](https://huggingface.co/joaovictorss04)
 
-## [Wingover](https://github.com/joaovictorss04/wingover) · Agente de código aberto para Windows
+## [Íris](https://github.com/joaovictorss04/iris-windows)
 
-O Wingover recebe pedidos em português ou inglês. Primeiro, lê os controles de acessibilidade do Windows. Quando precisa de mais contexto, recorre a capturas de tela ou reconhecimento de texto. Antes de agir, passa por uma verificação de permissões.
+Assistente de voz para Windows que recebe pedidos em português. Feita em C# e Python, com código aberto sob licença MIT, em versão beta.
 
-[<img src="assets/wingover-test.svg" width="100%" alt="Ilustração do teste 06 do Wingover. O agente escreve teste wingover e clica em Click Me. O teste confere os dois resultados.">](https://github.com/joaovictorss04/wingover/blob/2ff21fb975ca934f970cb984043e33497ea3d964/tests/e2e/test_local_agent.py#L168-L182)
+<a href="https://github.com/joaovictorss04/iris-windows"><img src="https://raw.githubusercontent.com/joaovictorss04/iris-windows/main/imagens/painel.png" width="100%" alt="Painel da Íris com lembretes, música, clima e calendário, com dados de exemplo"></a>
 
-Em **uma execução local** com o Qwen3-VL-8B e uma RTX 3060, o agente concluiu a tarefa em **4,4 segundos**. O teste leu o conteúdo do campo e conferiu o estado do botão após o clique. Em outro teste, o Wingover identificou uma instrução maliciosa na janela e manteve o arquivo de teste intacto.
+```text
+voz -> faster-whisper -> motor de regras (416 habilidades) -> ação no Windows
+                                |
+                                | não reconheceu
+                                v
+                           Qwen3-VL 8B -> ferramenta -> ação no Windows
+                                ^                             |
+                                +--------- resultado ---------+
+```
 
-[Código do teste](https://github.com/joaovictorss04/wingover/blob/2ff21fb975ca934f970cb984043e33497ea3d964/tests/e2e/test_local_agent.py#L168-L182) · [Resultados e ambiente](https://github.com/joaovictorss04/wingover/blob/2ff21fb975ca934f970cb984043e33497ea3d964/docs/benchmarks/README.md) · [Arquitetura](https://github.com/joaovictorss04/wingover/blob/main/docs/architecture/overview.md) · [Análise de ameaças](https://github.com/joaovictorss04/wingover/blob/main/docs/security/threat-model.md)
+- Pedidos conhecidos passam pelas regras e têm sempre a mesma resposta. O modelo local só entra no que elas não reconhecem.
+- Lê botões e campos pelo Windows UI Automation e usa imagem só quando precisa.
+- Excluir, desinstalar e enviar e-mail exigem o sim do usuário. Quem garante isso é o programa, não o modelo.
+- Limpa uma planilha, cria arquivos do Excel com fórmulas e monta um painel no Power BI.
+- O GitHub Actions gera o instalador e testa em um Windows limpo.
 
-## Outros projetos
+[Código-fonte](https://github.com/joaovictorss04/iris-windows) | [Baixar a beta](https://github.com/joaovictorss04/iris-windows/releases)
 
-**Íris · Assistente de voz local**  
-Ensino rotinas à Íris por voz, em português. Ela executa os comandos no computador e pede confirmação antes de ações sensíveis, como excluir um arquivo. Desenvolvo o projeto em C# e Python, com faster-whisper e llama.cpp. O código é privado.
+## [Wingover](https://github.com/joaovictorss04/wingover)
 
-**[PARSEC](https://github.com/joaovictorss04/PARSEC) · Balanço hídrico do solo**  
-Depois da chuva, já dá para entrar com a máquina no talhão? Para ajudar a responder, desenvolvo um [motor em Python](https://github.com/joaovictorss04/PARSEC/blob/main/csv_cli.py) que calcula a água armazenada no solo dia a dia. Ele separa o histórico de cada fazenda e rejeita séries com datas faltantes. A versão pública trabalha com dados históricos.
+Agente de voz e tela para Windows, em português e inglês. Feito em Python, com código aberto sob licença Apache 2.0, em prévia v0.1. Ele confere se cada ação teve o efeito esperado. Todos os resultados abaixo são de um modelo local. Os provedores em nuvem são aceitos, mas ainda não foram testados ao vivo.
 
-**Driven · Orquestração de agentes**  
-Desenvolvo um protótipo privado em que cinco agentes dividem as tarefas de análise meteorológica. Um deles revisa as entregas e pode pedir correções antes da minha aprovação.
+| Medição local, v0.1.0 | Resultado |
+|---|---|
+| Tarefa de duas etapas no computador, ambas verificadas | 4,4 s |
+| Transcrição de cerca de 4 s de áudio na GPU | 145 a 359 ms |
+| Agente parado após a parada de emergência | 5 ms |
+| CPU em repouso com a voz carregada | 0,69% |
+| Memória em repouso com o Whisper na GPU | 797 MB (a meta era 350 MB, não atingida) |
+| Testes da execução padrão | 126 aprovados, 19 opcionais não executados |
 
-## Ferramentas que utilizo
+Um computador de desenvolvimento com RTX 3060 de 12 GB, rodando o Qwen3-VL-8B no llama.cpp.
 
-- **IA e automação** · Python, C#, Qwen3-VL, llama.cpp, faster-whisper, Windows UI Automation
-- **Engenharia de dados** · SQL, pandas, PySpark, Azure Synapse, PostgreSQL, Power BI
+[Todos os resultados](https://github.com/joaovictorss04/wingover/blob/main/docs/benchmarks/README.md) | [Arquitetura](https://github.com/joaovictorss04/wingover/blob/main/docs/architecture/overview.md) | [Análise de ameaças](https://github.com/joaovictorss04/wingover/blob/main/docs/security/threat-model.md)
 
-Para oportunidades em **IA aplicada e desenvolvimento de agentes**, [fale comigo pelo LinkedIn](https://www.linkedin.com/in/joaovictorslv).
+## Ferramentas
+
+| Área | Ferramentas |
+|---|---|
+| Linguagens | Python, C#, SQL |
+| IA | Qwen3-VL, llama.cpp, faster-whisper, tool calling, Windows UI Automation |
+| Dados | PySpark, pandas, Azure Synapse, PostgreSQL, Power BI |
+
+Para oportunidades em IA aplicada e dados, [fale comigo pelo LinkedIn](https://www.linkedin.com/in/joaovictorslv).
